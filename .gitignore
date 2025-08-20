@@ -1,0 +1,56 @@
+# 環境変数・設定ファイル
+.env
+.env.local
+.env.production
+.env.development
+config.json
+config.local.json
+
+# ログファイル
+*.log
+server.log
+
+# 一時ファイル
+*.tmp
+*.temp
+*.cache
+
+# IDEファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node.js (将来的に使用する可能性)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python (サーバー実行で使用)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+
+# バックアップファイル
+*.bak
+*.backup
+*~
+
+# 機密情報を含む可能性のあるファイル
+secrets/
+keys/
+certs/
+*.key
+*.pem
+*.p12

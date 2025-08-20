@@ -1,0 +1,39 @@
+{
+  "name": "live-db",
+  "version": "1.0.0",
+  "description": "🎵 LIVE.db - ライブ・フェス参戦記録を管理するモダンなWebアプリケーション",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --bind 0.0.0.0",
+    "serve": "npx serve . -p 8080",
+    "dev": "python3 -m http.server 8080 --bind 0.0.0.0"
+  },
+  "keywords": [
+    "live",
+    "concert",
+    "festival",
+    "music",
+    "record",
+    "spotify",
+    "tailwindcss",
+    "javascript",
+    "webapp"
+  ],
+  "author": "Claude Code + Human Collaboration",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/live-db.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/live-db/issues"
+  },
+  "homepage": "https://github.com/username/live-db#readme",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.6.0"
+  }
+}
